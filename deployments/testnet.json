@@ -1,0 +1,11 @@
+{
+  "chainId": 97,
+  "network": "BNB Smart Chain testnet",
+  "factory": "0x31bB445e596605f2D65c4F7B4395967a2f1C9579",
+  "vaultImplementation": "0x2B6afef5ee9B71C9571E0aB6FAB622144022151D",
+  "tokens": {
+    "tUSDT": "0x294d9E2046cDFa033DB81EDf81DbF007d46Ffe99",
+    "tUSDC": "0xEF475adff8B61c3E367172779717F1b1c4518AE1",
+    "tFEE": "0xfde1caF84886E070BDdf7239e2AEB6221280e0fc"
+  }
+}
