@@ -7,7 +7,7 @@
   "gasUsed": "4031485",
   "verification": {
     "sourcify": "match",
-    "bscscan": "pending"
+    "bscscan": "verified"
   },
   "inactivityPeriodSeconds": 15552000,
   "tokens": {

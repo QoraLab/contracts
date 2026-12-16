@@ -14,7 +14,7 @@
 <p>
   <a href="https://github.com/QoraLab/contracts/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/QoraLab/contracts/actions/workflows/ci.yml/badge.svg" /></a>
   <img alt="Tests" src="https://img.shields.io/badge/tests-25%20passing-2EA44F?style=flat-square" />
-  <img alt="Verified" src="https://img.shields.io/badge/source-verified%20on%20Sourcify-2EA44F?style=flat-square" />
+  <img alt="Verified" src="https://img.shields.io/badge/source-verified%20on%20BscScan-2EA44F?style=flat-square" />
   <img alt="Audit" src="https://img.shields.io/badge/audit-not%20yet-CA6A00?style=flat-square" />
 </p>
 
@@ -26,12 +26,12 @@ Every outbound action from a Qora vault needs the owner wallet and a one-time **
 
 | Contract | Address | Verification |
 | --- | --- | --- |
-| `QoraFactory` | [`0x7095cd9a5472596399194EE01e9F46c99E4C9e21`](https://bscscan.com/address/0x7095cd9a5472596399194EE01e9F46c99E4C9e21) | Sourcify match, BscScan pending |
-| `QoraVault` implementation | [`0x7169D0E1a98b5406755ac409e45d6460E14eddA9`](https://bscscan.com/address/0x7169D0E1a98b5406755ac409e45d6460E14eddA9) | Sourcify match, BscScan pending |
+| `QoraFactory` | [`0x7095cd9a5472596399194EE01e9F46c99E4C9e21`](https://bscscan.com/address/0x7095cd9a5472596399194EE01e9F46c99E4C9e21#code) | Verified on BscScan, Sourcify match |
+| `QoraVault` implementation | [`0x7169D0E1a98b5406755ac409e45d6460E14eddA9`](https://bscscan.com/address/0x7169D0E1a98b5406755ac409e45d6460E14eddA9#code) | Verified on BscScan, Sourcify match |
 
 Deployment transaction: [`0xeebffcb2…54c0a700`](https://bscscan.com/tx/0xeebffcb28f02540682d295b7d546deb8e878a3b989b0d4c80fb1b3e354c0a700). 4,031,485 gas at 0.05 gwei.
 
-The testnet deployment and mock tokens are in [`deployments/testnet.json`](./deployments/testnet.json).
+The full machine-readable network configuration (chain 56 and 97: RPCs, explorers, BEP-20 tokens, addresses) is in [`bnbconfig.json`](./bnbconfig.json). Deployment records: [`deployments/mainnet.json`](./deployments/mainnet.json) and [`deployments/testnet.json`](./deployments/testnet.json).
 
 ## Architecture
 
